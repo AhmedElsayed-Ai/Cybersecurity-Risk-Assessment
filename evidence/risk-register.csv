@@ -1,0 +1,5 @@
+system,breach_cost,likelihood,risk_score,priority
+Web Server in the DMZ,7,9,63,1
+Internal File Server,9,5,45,2
+Hardware-Based Spam Filter Firewall,8,4,32,3
+Internal Print Server,2,3,6,4
