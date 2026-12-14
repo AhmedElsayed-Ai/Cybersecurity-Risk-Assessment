@@ -85,3 +85,9 @@ Asset-based risk assessment, business impact analysis, relative likelihood estim
 ## Scope and limitations
 
 This is an academic scenario, not a risk assessment commissioned by a real organization. The input estimates are subjective and are not empirical breach probabilities or financial losses. The simplified model is useful for illustrating prioritization but does not capture uncertainty, existing control effectiveness, dependencies or residual risk. No live vulnerability scan, control implementation, incident response or residual-risk measurement is claimed. The public adaptation preserves the original memo's scores and ranking and excludes recipient information.
+
+## Languages, tools and evidence status
+
+**Languages and file formats:** Python, CSV, SVG, Markdown.
+
+Original two-page memo scores and rank are reproduced in CSV and matrix. The exact published Python utility and CSV were run locally during review; output 63, 45, 32, 6 matched the four original priorities. No real-world control implementation or measured risk reduction is claimed.
