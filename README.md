@@ -2,7 +2,7 @@
 
 **Ahmed Elsayed · triOS College · Academic security risk assessment · March 12, 2026**
 
-[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed-ai.github.io/AhmedElsayed-Ai/)
+[Ahmed Elsayed — Personal Website & Technical Portfolio](https://ahmedelsayed.ca/)
 
 A practical academic case study applying a simplified risk-scoring method to four organizational system types. It demonstrates how business impact and estimated likelihood can guide prioritization when security resources are limited.
 
